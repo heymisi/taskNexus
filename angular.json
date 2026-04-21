@@ -11,13 +11,19 @@
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
-          "type": "component"
+          "type": "component",
+          "skipTests": true,
+          "inlineStyle": true
         },
         "@schematics/angular:directive": {
-          "type": "directive"
+          "type": "directive",
+          "skipTests": true
         },
         "@schematics/angular:service": {
-          "type": "service"
+          "skipTests": true
+        },
+        "@schematics/angular:pipe": {
+          "skipTests": true
         }
       },
       "root": "",

@@ -3,7 +3,7 @@ import { Component } from '@angular/core';
 @Component({
   selector: 'app-top-bar',
   imports: [],
-  templateUrl: './top-bar.html',
-  styleUrl: './top-bar.css',
+  templateUrl: './top-bar.component.html',
+  styles: ``,
 })
-export class TopBar {}
+export class TopBarComponent {}
